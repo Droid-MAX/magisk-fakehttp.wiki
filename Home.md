@@ -14,6 +14,14 @@ Run fakehttp on boot with Magisk
 
 当在配置文件中指定了 `payload` 参数后， `hostname` 参数将会被忽略。
 
+### 适用平台
+
+详见：[各系统支持情况](https://github.com/MikeWang000000/FakeHTTP/wiki/%E5%90%84%E7%B3%BB%E7%BB%9F%E6%94%AF%E6%8C%81%E6%83%85%E5%86%B5)
+
+内核： Linux >= 3.8
+
+依赖： nft >= 0.9.6 或者 iptables >= 1.4.20
+
 ### 开源许可证
 
 GNU General Public License v3.0
