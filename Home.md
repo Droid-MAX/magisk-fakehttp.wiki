@@ -1,0 +1,17 @@
+## MagiskFakehttp
+
+Run fakehttp on boot with Magisk
+
+> 由于 `FakeHTTP` 目前正处于初步开发阶段，故使用方法在未来可能会发生变化！
+
+### 使用方法
+
+进入 [Releases](https://github.com/Droid-MAX/magisk-fakehttp/releases/latest) 页面，下载 `MagiskFakehttp-[VERSION].zip` 压缩包。在 `Magisk` 、 `KernelSU` 或 `APatch` 管理器当中安装该模块后重启。
+
+模块默认配置文件位于 `/sdcard/.fakehttp.conf` ，默认日志文件位于 `/sdcard/.fakehttp.log` ，默认监听 `wlan0` 接口，默认使用的混淆参数为 `www.speedtest.cn` ，使用 `iptables` 命令来创建防火墙规则，同时处理出站及入站的 `IPv4/IPv6` 流量。
+
+当在配置文件中指定了 `payload` 参数后， `hostname` 参数将会被忽略。
+
+### 开源许可证
+
+GNU General Public License v3.0
