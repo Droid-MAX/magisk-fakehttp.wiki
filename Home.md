@@ -4,6 +4,16 @@ Run fakehttp on boot with Magisk
 
 > 由于 `FakeHTTP` 目前正处于初步开发阶段，故使用方法在未来可能会发生变化！
 
+### 安装前的准备工作
+
+1. 查看内核版本是否满足要求：在终端输入或者 `adb` 输入 `uname -a` 或者 `cat /proc/version`
+
+内核版本要求：`>=3.8`
+
+2. 查看内核功能是否满足要求：在终端输入或者 `adb` 输入 `zcat /proc/config.gz | grep -E "CONFIG_INET|CONFIG_NETFILTER|CONFIG_NFT_CT|CONFIG_NFT_QUEUE|CONFIG_NF_CONNTRACK|CONFIG_NF_TABLES"`
+
+确认相关功能已启用(输出项未被注释，值不为 `N/n` 或非空)
+
 ### 使用方法
 
 进入 [Releases](https://github.com/Droid-MAX/magisk-fakehttp/releases/latest) 页面，下载 `MagiskFakehttp-[VERSION].zip` 压缩包。在 `Magisk` 、 `KernelSU` 或 `APatch` 管理器当中安装该模块后重启。
