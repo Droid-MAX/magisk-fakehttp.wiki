@@ -20,6 +20,8 @@ Run fakehttp on boot with Magisk
 
 模块默认配置文件位于 `/sdcard/.fakehttp.conf` ，默认日志文件位于 `/sdcard/.fakehttp.log` ，默认启用安静模式 `silent mode` ，默认监听 `wlan0` 接口，默认使用的混淆参数为 `www.speedtest.cn` ，使用 `iptables` 命令来创建防火墙规则，同时处理出站及入站的 `IPv4/IPv6` 流量。
 
+若需要监听所有接口，修改配置文件中的 `interface` 变量值为 `all` ，保存重启后即可生效。
+
 若需要禁止输出日志文件，注释掉或者删除配置文件中的 `logfile` 变量所在行代码，重启后即可生效。
 
 当在配置文件中指定了 `payload` 参数后， `hostname` 参数将会被忽略。
