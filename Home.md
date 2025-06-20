@@ -26,6 +26,8 @@ Run fakehttp on boot with Magisk
 
 当在配置文件中指定了 `payload` 参数后， `hostname` 参数将会被忽略。
 
+动态 TTL：例如入站方向跃点数为 12，`pct` 设为 60 可以将 TTL 提升为 12 * 60% = 7。注意不对称路由情况（入站/出站方向跃点数不一致），不要将百分比设置太大。
+
 ### 适用平台
 
 详见：[各系统支持情况](https://github.com/MikeWang000000/FakeHTTP/wiki/%E5%90%84%E7%B3%BB%E7%BB%9F%E6%94%AF%E6%8C%81%E6%83%85%E5%86%B5)
