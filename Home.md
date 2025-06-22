@@ -18,13 +18,11 @@ Run fakehttp on boot with Magisk
 
 进入 [Releases](https://github.com/Droid-MAX/magisk-fakehttp/releases/latest) 页面，下载 `MagiskFakehttp-[VERSION].zip` 压缩包。在 `Magisk` 、 `KernelSU` 或 `APatch` 管理器当中安装该模块后重启。
 
-模块默认配置文件位于 `/sdcard/.fakehttp.conf` ，默认日志文件位于 `/sdcard/.fakehttp.log` ，默认启用安静模式 `silent mode` ，默认监听 `wlan0` 接口，默认使用的混淆参数为 `www.speedtest.cn` ，使用 `iptables` 命令来创建防火墙规则，同时处理出站及入站的 `IPv4/IPv6` 流量。
+模块默认配置文件位于 `/sdcard/.fakehttp.conf` ，默认日志文件位于 `/sdcard/.fakehttp.log` ，默认监听 `wlan0` 接口，默认使用的混淆参数为 `www.speedtest.cn` ，使用 `iptables` 命令来创建防火墙规则，同时处理出站及入站的 `IPv4/IPv6` 流量。
 
 若需要监听所有接口，修改配置文件中的 `interface` 变量值为 `all` ，保存重启后即可生效。
 
 若需要禁止输出日志文件，注释掉或者删除配置文件中的 `logfile` 变量所在行代码，重启后即可生效。
-
-当在配置文件中指定了 `payload` 参数后， `hostname` 参数将会被忽略。
 
 动态 TTL：例如入站方向跃点数为 12，`pct` 设为 60 可以将 TTL 提升为 12 * 60% = 7。注意不对称路由情况（入站/出站方向跃点数不一致），不要将百分比设置太大。
 
